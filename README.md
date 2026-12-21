@@ -44,3 +44,15 @@ Your sign-in is stored in `~/.config/pixelate/token.json`. Delete that file to s
 2. The target is shrunk to the grid size, so each pixel is one cell's colour.
 3. Each cell gets the tile closest in colour (CIELAB). Reusing a tile right next to itself costs a little extra, which spreads the photos out.
 4. The tiles are composited, each tinted slightly toward its cell's colour.
+
+## Sponsor me
+
+I'm an Open Source evangelist, creating stuff that does not exist yet to help
+get rid of secondary activities and to enhance systems already in place, be it
+documentation or web sites.
+
+The sponsorship is an unique opportunity to alleviate more hours for me to
+maintain my projects, create new ones and contribute to the large community
+we're all part of :)
+
+[Support me on GitHub Sponsors](https://github.com/sponsors/phun-ky).
